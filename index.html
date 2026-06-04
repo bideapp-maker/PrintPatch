@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrintPatch — Support</title>
+<meta name="description" content="Support and help for PrintPatch — the 3D-printing companion that turns your own print history into fewer failures over time.">
+<style>
+  :root{
+    --ink:#202C39; --slate:#283845; --raised:#33455A;
+    --sep:rgba(255,255,255,.08);
+    --sage:#B8B08D; --peach:#F2D492; --tangerine:#F29559;
+    --text:#F4F1E8; --text2:#B8B08D; --text3:rgba(184,176,141,.6);
+    --success:#8FB573; --fail:#E0664F;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:var(--ink); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:720px; margin:0 auto; padding:48px 22px 80px;}
+  a{color:var(--tangerine); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .brand{display:flex; align-items:center; gap:12px; margin-bottom:6px;}
+  .mark{width:44px; height:44px; border-radius:12px;
+    background:linear-gradient(135deg,var(--tangerine),var(--peach));
+    display:flex; align-items:center; justify-content:center; flex:0 0 auto;}
+  .mark svg{width:26px; height:26px;}
+  .wordmark{font-size:1.6rem; font-weight:700; letter-spacing:-.01em;}
+  .tagline{color:var(--text2); font-size:1.02rem; margin:2px 0 34px;}
+  h1{font-size:1.5rem; font-weight:700; margin:0 0 4px;}
+  h2{font-size:1.12rem; font-weight:600; margin:0 0 12px; color:var(--text);}
+  .accent{color:var(--tangerine);}
+  .card{background:var(--slate); border:1px solid var(--sep);
+    border-radius:16px; padding:22px 22px; margin:16px 0;}
+  .card p:last-child{margin-bottom:0;}
+  .lead{font-size:1.05rem;}
+  ul.faq{list-style:none; margin:0; padding:0;}
+  ul.faq li{padding:16px 0; border-bottom:1px solid var(--sep);}
+  ul.faq li:last-child{border-bottom:none; padding-bottom:0;}
+  ul.faq li:first-child{padding-top:0;}
+  .q{font-weight:600; margin:0 0 6px;}
+  .a{color:var(--text2); margin:0;}
+  .btn{display:inline-block; background:var(--tangerine); color:var(--ink);
+    font-weight:600; padding:13px 22px; border-radius:12px; margin-top:6px;}
+  .btn:hover{text-decoration:none; opacity:.92;}
+  footer{margin-top:40px; color:var(--text3); font-size:.85rem; text-align:center;}
+  footer a{color:var(--text2);}
+  .muted{color:var(--text2);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="brand">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M13.5 2.5l1.6 3.4 3.4 1.6-3.4 1.6-1.6 3.4-1.6-3.4L8.5 7.5l3.4-1.6 1.6-3.4z" fill="#202C39"/>
+        <path d="M6 13l.9 2 2 .9-2 .9L6 19l-.9-2-2-.9 2-.9L6 13z" fill="#202C39"/>
+        <path d="M17.5 14.5l.7 1.5 1.5.7-1.5.7-.7 1.5-.7-1.5-1.5-.7 1.5-.7.7-1.5z" fill="#202C39"/>
+      </svg>
+    </div>
+    <div class="wordmark">PrintPatch</div>
+  </div>
+  <p class="tagline">Better prints, less waste.</p>
+
+  <h1>Support</h1>
+  <div class="card">
+    <p class="lead">Need a hand, hit a bug, or have an idea? We'd love to hear from you.</p>
+    <p>Email us at <a href="mailto:bideapp@gmail.com">bideapp@gmail.com</a> and we'll get back to you. Including your device model and iOS version helps us help you faster.</p>
+    <a class="btn" href="mailto:bideapp@gmail.com">Email Support</a>
+  </div>
+
+  <h2 style="margin-top:34px;">Frequently asked questions</h2>
+  <div class="card">
+    <ul class="faq">
+      <li>
+        <p class="q">How does the diagnosis work?</p>
+        <p class="a">Every print you log builds your personal history. PrintPatch finds the patterns in your own data — the spool that keeps stringing, the material that warps — and suggests fixes grounded in what it sees. The more you log, the sharper it gets.</p>
+      </li>
+      <li>
+        <p class="q">Is my data private?</p>
+        <p class="a">Yes. PrintPatch is offline-first — your logs, inventory, and photos live on your device and sync privately through your own iCloud. See our <a href="privacy.html">Privacy Policy</a> for the details on the optional AI features.</p>
+      </li>
+      <li>
+        <p class="q">What do I get with Premium?</p>
+        <p class="a">AI Insights (a full personalized report tuned to your printer and filament), photo diagnosis, automatic filament import from receipts, unlimited cost projects, and data export. It's a monthly or annual subscription with a 3-day free trial.</p>
+      </li>
+      <li>
+        <p class="q">How do I manage or cancel my subscription?</p>
+        <p class="a">Subscriptions are handled by Apple. Open the Settings app, tap your name, then Subscriptions — or open the App Store, tap your photo, then Subscriptions. You can manage or cancel anytime there.</p>
+      </li>
+      <li>
+        <p class="q">Will I lose my data if I change phones?</p>
+        <p class="a">With iCloud on, your data syncs to your new device automatically. PrintPatch also includes a manual Backup &amp; Restore in the Toolkit tab so you can keep your own copy as extra insurance.</p>
+      </li>
+      <li>
+        <p class="q">Which printers does it support?</p>
+        <p class="a">Any FDM printer. You can pick from a built-in list of popular models or add your own, and the reference library includes specs for many common machines.</p>
+      </li>
+    </ul>
+  </div>
+
+  <footer>
+    <p>© 2026 Gock Labs · <a href="privacy.html">Privacy Policy</a> · <a href="mailto:bideapp@gmail.com">Contact</a></p>
+  </footer>
+
+</div>
+</body>
+</html>

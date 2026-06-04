@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrintPatch — Privacy Policy</title>
+<meta name="description" content="PrintPatch Privacy Policy — how the app handles your data. Offline-first, no account, no tracking.">
+<style>
+  :root{
+    --ink:#202C39; --slate:#283845; --raised:#33455A;
+    --sep:rgba(255,255,255,.08);
+    --sage:#B8B08D; --peach:#F2D492; --tangerine:#F29559;
+    --text:#F4F1E8; --text2:#B8B08D; --text3:rgba(184,176,141,.6);
+    --success:#8FB573; --fail:#E0664F;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:var(--ink); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:720px; margin:0 auto; padding:48px 22px 80px;}
+  a{color:var(--tangerine); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .brand{display:flex; align-items:center; gap:12px; margin-bottom:6px;}
+  .mark{width:44px; height:44px; border-radius:12px;
+    background:linear-gradient(135deg,var(--tangerine),var(--peach));
+    display:flex; align-items:center; justify-content:center; flex:0 0 auto;}
+  .mark svg{width:26px; height:26px;}
+  .wordmark{font-size:1.6rem; font-weight:700; letter-spacing:-.01em;}
+  h1{font-size:1.6rem; font-weight:700; margin:30px 0 4px;}
+  .updated{color:var(--text3); font-size:.9rem; margin:0 0 28px;}
+  h2{font-size:1.15rem; font-weight:600; margin:30px 0 10px;}
+  p{margin:0 0 14px;}
+  .card{background:var(--slate); border:1px solid var(--sep);
+    border-radius:16px; padding:22px; margin:18px 0;}
+  .lead{font-size:1.06rem;}
+  ul{margin:0 0 14px; padding-left:20px;}
+  li{margin:7px 0; color:var(--text2);}
+  li strong{color:var(--text);}
+  .muted{color:var(--text2);}
+  .pill{display:inline-block; font-size:.78rem; font-weight:600; color:var(--ink);
+    background:linear-gradient(135deg,var(--tangerine),var(--peach));
+    padding:3px 10px; border-radius:999px; margin-bottom:10px;}
+  footer{margin-top:40px; color:var(--text3); font-size:.85rem; text-align:center;}
+  footer a{color:var(--text2);}
+  hr{border:none; border-top:1px solid var(--sep); margin:30px 0;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="brand">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M13.5 2.5l1.6 3.4 3.4 1.6-3.4 1.6-1.6 3.4-1.6-3.4L8.5 7.5l3.4-1.6 1.6-3.4z" fill="#202C39"/>
+        <path d="M6 13l.9 2 2 .9-2 .9L6 19l-.9-2-2-.9 2-.9L6 13z" fill="#202C39"/>
+        <path d="M17.5 14.5l.7 1.5 1.5.7-1.5.7-.7 1.5-.7-1.5-1.5-.7 1.5-.7.7-1.5z" fill="#202C39"/>
+      </svg>
+    </div>
+    <div class="wordmark">PrintPatch</div>
+  </div>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: June 4, 2026</p>
+
+  <div class="card">
+    <span class="pill">The short version</span>
+    <p class="lead muted">PrintPatch is offline-first. Your data lives on your device, syncs privately through your own iCloud, and we don't require an account. We don't sell your data, show you ads, or use tracking. The only time anything leaves your device is when <em>you</em> choose to use a Premium AI feature — and even then it's used solely to give you a result.</p>
+  </div>
+
+  <h2>Who we are</h2>
+  <p>PrintPatch ("the app", "we", "us") is developed by Gock Labs. If you have any questions about this policy, contact us at <a href="mailto:bideapp@gmail.com">bideapp@gmail.com</a>.</p>
+
+  <h2>Data stored on your device</h2>
+  <p>Everything you create in PrintPatch — your print logs, photos, filament and parts inventory, printers, calibrations, costs, invoices, designs, and sales — is stored locally on your device. The app is built to work fully offline.</p>
+
+  <h2>iCloud sync</h2>
+  <p>If you're signed into iCloud, your PrintPatch data syncs across your own Apple devices using Apple's CloudKit, inside your personal iCloud account. This sync is handled by Apple. We never have access to your iCloud data, and we cannot see it. You can turn iCloud off for the app in your device's Settings at any time.</p>
+
+  <h2>Premium AI features</h2>
+  <p>Some Premium features send data off your device <strong>only when you actively use them</strong>:</p>
+  <ul>
+    <li><strong>AI Insights</strong> — sends a summary of your print history (such as materials, printers, outcomes, and the patterns found) to generate your personalized report.</li>
+    <li><strong>Diagnose from Photo</strong> — sends the photo you choose of a print so it can be analyzed for likely issues and fixes.</li>
+    <li><strong>Filament import</strong> — sends the receipt or invoice image you choose so filament and parts details can be extracted. The app is designed to read only product details and to ignore personal information such as names, addresses, order numbers, and payment details.</li>
+  </ul>
+  <p>This data is sent over an encrypted connection to our processing backend (hosted on Google Cloud / Firebase) and to our AI provider, <strong>Anthropic</strong>, which generates the result. It is used <strong>only</strong> to produce the output you asked for. It is not used to advertise to you, is not sold, and—under Anthropic's API terms—is not used to train AI models. Because PrintPatch has no account system, these requests aren't tied to your name or identity.</p>
+
+  <h2>What we don't do</h2>
+  <ul>
+    <li>We don't require an account, name, or email to use the app.</li>
+    <li>We don't include third-party advertising.</li>
+    <li>We don't use third-party analytics or tracking SDKs, and we don't track you across other apps or websites.</li>
+    <li>We don't sell or rent your data to anyone.</li>
+  </ul>
+
+  <h2>Subscriptions</h2>
+  <p>Premium subscriptions are processed entirely by Apple through the App Store. We never receive or handle your payment information. Apple's handling of your purchase is governed by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+
+  <h2>Children</h2>
+  <p>PrintPatch is intended for makers and hobbyists and is not directed to children under 13. We don't knowingly collect personal information from children.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>Don't use the Premium AI features and nothing leaves your device.</li>
+    <li>Turn off iCloud for PrintPatch in Settings to keep data only on your device.</li>
+    <li>Delete the app to remove its on-device data (use Backup &amp; Restore first if you want to keep a copy).</li>
+  </ul>
+
+  <h2>Changes to this policy</h2>
+  <p>If we make material changes, we'll update this page and the "Last updated" date above. Continued use of the app after changes means you accept the updated policy.</p>
+
+  <h2>Contact</h2>
+  <p>Questions? Email <a href="mailto:bideapp@gmail.com">bideapp@gmail.com</a>.</p>
+
+  <hr>
+  <footer>
+    <p>© 2026 Gock Labs · <a href="index.html">Support</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
